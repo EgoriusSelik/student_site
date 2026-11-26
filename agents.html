@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Штаб Valorant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Штаб <span>Valorant</span></a>
+    <button class="menu-btn" aria-label="Открыть меню">☰</button>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="agents.html" class="active">Агенты</a>
+      <a href="maps.html">Карты</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Агенты Valorant</h1>
+  <p class="lead">Десять агентов, представленных на старте игры и в первые годы.
+  Нажмите на карточку, чтобы открыть страницу агента с описанием и способностями.</p>
+
+  <div class="controls">
+    <input id="searchInput" type="search" placeholder="Поиск: имя, описание, роль...">
+    <select id="roleFilter">
+      <option value="all">Все роли</option>
+      <option value="Дуэлянт">Дуэлянт</option>
+      <option value="Страж">Страж</option>
+      <option value="Инициатор">Инициатор</option>
+      <option value="Контроллер">Контроллер</option>
+    </select>
+  </div>
+  <p id="countInfo" class="count-info"></p>
+  <div class="grid" id="agentsGrid"></div>
+</main>
+
+<footer class="footer">Учебный проект по информатике. Не является официальным сайтом Riot Games.</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

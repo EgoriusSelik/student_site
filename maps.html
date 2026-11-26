@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Штаб Valorant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Штаб <span>Valorant</span></a>
+    <button class="menu-btn" aria-label="Открыть меню">☰</button>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="agents.html">Агенты</a>
+      <a href="maps.html" class="active">Карты</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Карты «Штаб-Кубка»</h1>
+  <p class="lead">Три карты турнира. Нажмите на название карты, чтобы увидеть её упрощённую схему:
+  площадки (сайты), коридоры и спавны команд.</p>
+
+  <div class="controls map-tabs" id="mapTabs"></div>
+  <div id="mapPanel" class="map-panel"></div>
+</main>
+
+<footer class="footer">Учебный проект по информатике. Не является официальным сайтом Riot Games.</footer>
+<script src="script.js"></script>
+<script>
+  const requested = new URLSearchParams(location.search).get('map');
+  if (requested && MAPS.some(m => m.id === requested)) currentMap = requested;
+  renderMaps();
+</script>
+
+</body>
+</html>
